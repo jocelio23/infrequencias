@@ -1,9 +1,9 @@
 {
     "sistema": "Escola",
     "tipo": "Infrequências",
-    "data_extracao": "2026-11-27",
-    "data_hora_extracao": "2026-11-27T14:30:10.094950",
-    "total_faltas": 10955,
+    "data_extracao": "2026-11-30",
+    "data_hora_extracao": "2026-11-30T07:32:24.753215",
+    "total_faltas": 10965,
     "infrequencias": [
         {
             "chamada_id": 494,
@@ -23148,6 +23148,20 @@
             "professor_id": 19
         },
         {
+            "chamada_id": 73632,
+            "data": "2026-11-27",
+            "status": "falta",
+            "created_at": "2026-11-27T16:35:03",
+            "aluno_id": 90,
+            "aluno_nome": "ANDREW DA COSTA BRAGA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 30
+        },
+        {
             "chamada_id": 6192,
             "data": "2026-04-22",
             "status": "falta",
@@ -23440,6 +23454,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 19
+        },
+        {
+            "chamada_id": 73633,
+            "data": "2026-11-27",
+            "status": "falta",
+            "created_at": "2026-11-27T16:35:03",
+            "aluno_id": 91,
+            "aluno_nome": "ANTONIA RANIQUELI GERMANO BATISTA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 30
         },
         {
             "chamada_id": 1189,
@@ -23986,6 +24014,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 35
+        },
+        {
+            "chamada_id": 73637,
+            "data": "2026-11-27",
+            "status": "falta",
+            "created_at": "2026-11-27T16:35:03",
+            "aluno_id": 93,
+            "aluno_nome": "DAVI RODRIGUES RUFINO",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 30
         },
         {
             "chamada_id": 7414,
@@ -26662,6 +26704,20 @@
             "professor_id": 19
         },
         {
+            "chamada_id": 73646,
+            "data": "2026-11-27",
+            "status": "falta",
+            "created_at": "2026-11-27T16:35:03",
+            "aluno_id": 105,
+            "aluno_nome": "JOÃO LINKON SOUZA CARVALHO",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 30
+        },
+        {
             "chamada_id": 423,
             "data": "2026-03-30",
             "status": "falta",
@@ -27248,6 +27304,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 28
+        },
+        {
+            "chamada_id": 73647,
+            "data": "2026-11-27",
+            "status": "falta",
+            "created_at": "2026-11-27T16:35:03",
+            "aluno_id": 106,
+            "aluno_nome": "JOÃO LUCAS BRAGA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 30
         },
         {
             "chamada_id": 1798,
@@ -30176,6 +30246,20 @@
             "professor_id": 17
         },
         {
+            "chamada_id": 73657,
+            "data": "2026-11-27",
+            "status": "falta",
+            "created_at": "2026-11-27T16:35:03",
+            "aluno_id": 116,
+            "aluno_nome": "MARCOS EMANUEL REBOUÇAS DA COSTA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 30
+        },
+        {
             "chamada_id": 36456,
             "data": "2026-08-03",
             "status": "falta",
@@ -31322,6 +31406,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 28
+        },
+        {
+            "chamada_id": 73661,
+            "data": "2026-11-27",
+            "status": "falta",
+            "created_at": "2026-11-27T16:35:03",
+            "aluno_id": 529,
+            "aluno_nome": "MURILO DE SOUZA RODRIGUES",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 30
         },
         {
             "chamada_id": 28176,
@@ -32710,6 +32808,20 @@
             "professor_id": 19
         },
         {
+            "chamada_id": 73671,
+            "data": "2026-11-27",
+            "status": "falta",
+            "created_at": "2026-11-27T16:35:03",
+            "aluno_id": 130,
+            "aluno_nome": "VICTOR BENJAMIN COSTA COSTA FREITAS",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 30
+        },
+        {
             "chamada_id": 5635,
             "data": "2026-04-21",
             "status": "falta",
@@ -33254,6 +33366,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 19
+        },
+        {
+            "chamada_id": 73672,
+            "data": "2026-11-27",
+            "status": "falta",
+            "created_at": "2026-11-27T16:35:03",
+            "aluno_id": 131,
+            "aluno_nome": "VIVIANE MAIA PORTO",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 30
         },
         {
             "chamada_id": 5636,
@@ -33996,6 +34122,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 19
+        },
+        {
+            "chamada_id": 73673,
+            "data": "2026-11-27",
+            "status": "falta",
+            "created_at": "2026-11-27T16:35:03",
+            "aluno_id": 530,
+            "aluno_nome": "YASMIN KETILLY RODRIGUES DA SILVA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 30
         },
         {
             "chamada_id": 1952,
