@@ -1,9 +1,9 @@
 {
     "sistema": "Escola",
     "tipo": "Infrequências",
-    "data_extracao": "2026-12-01",
-    "data_hora_extracao": "2026-12-01T14:30:09.429023",
-    "total_faltas": 11130,
+    "data_extracao": "2026-12-02",
+    "data_hora_extracao": "2026-12-02T14:30:09.938804",
+    "total_faltas": 11156,
     "infrequencias": [
         {
             "chamada_id": 494,
@@ -24142,6 +24142,20 @@
             "professor_id": 28
         },
         {
+            "chamada_id": 74480,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:50:28",
+            "aluno_id": 538,
+            "aluno_nome": "DAIANE DA SILVA DE OLIVEIRA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 10153,
             "data": "2026-04-30",
             "status": "falta",
@@ -25344,6 +25358,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 28
+        },
+        {
+            "chamada_id": 74484,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:50:28",
+            "aluno_id": 98,
+            "aluno_nome": "ELLOÍZE SOFIA DA COSTA SILVA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
         },
         {
             "chamada_id": 8110,
@@ -28326,6 +28354,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 30
+        },
+        {
+            "chamada_id": 74493,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:50:28",
+            "aluno_id": 531,
+            "aluno_nome": "JOSE IAN DOS SANTOS SILVA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
         },
         {
             "chamada_id": 988,
@@ -31366,6 +31408,20 @@
             "professor_id": 28
         },
         {
+            "chamada_id": 74503,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:50:28",
+            "aluno_id": 118,
+            "aluno_nome": "MARIA FERNANDA REBOUÇAS AURÉLIO",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 14674,
             "data": "2026-05-12",
             "status": "falta",
@@ -32486,6 +32542,20 @@
             "professor_id": 28
         },
         {
+            "chamada_id": 74508,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:50:28",
+            "aluno_id": 123,
+            "aluno_nome": "RÁVYNNA LARA GOMES PINHEIRO",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 7441,
             "data": "2026-04-24",
             "status": "falta",
@@ -32694,6 +32764,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 28
+        },
+        {
+            "chamada_id": 74509,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:50:28",
+            "aluno_id": 124,
+            "aluno_nome": "RYAN LUKAS DA SILVA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
         },
         {
             "chamada_id": 9308,
@@ -32946,6 +33030,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 28
+        },
+        {
+            "chamada_id": 74510,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:50:28",
+            "aluno_id": 125,
+            "aluno_nome": "SARA BIANCA REBOUÇAS DA ROCHA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
         },
         {
             "chamada_id": 1223,
@@ -33450,6 +33548,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 28
+        },
+        {
+            "chamada_id": 74515,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:50:28",
+            "aluno_id": 130,
+            "aluno_nome": "VICTOR BENJAMIN COSTA COSTA FREITAS",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
         },
         {
             "chamada_id": 5635,
@@ -34808,6 +34920,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 28
+        },
+        {
+            "chamada_id": 74517,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:50:28",
+            "aluno_id": 530,
+            "aluno_nome": "YASMIN KETILLY RODRIGUES DA SILVA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
         },
         {
             "chamada_id": 1952,
@@ -38674,6 +38800,20 @@
             "professor_id": 30
         },
         {
+            "chamada_id": 74574,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T08:36:15",
+            "aluno_id": 143,
+            "aluno_nome": "Francisco Reinaldo Da Silva Neto",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 20
+        },
+        {
             "chamada_id": 2242,
             "data": "2026-04-09",
             "status": "falta",
@@ -40718,6 +40858,20 @@
             "professor_id": 30
         },
         {
+            "chamada_id": 74584,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T08:36:15",
+            "aluno_id": 153,
+            "aluno_nome": "JUAN SOUSA DA SILVA",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 20
+        },
+        {
             "chamada_id": 15862,
             "data": "2026-05-14",
             "status": "falta",
@@ -41584,6 +41738,20 @@
             "curso_id": 12,
             "curso_nome": "Agronegócio 2",
             "professor_id": 30
+        },
+        {
+            "chamada_id": 74587,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T08:36:15",
+            "aluno_id": 156,
+            "aluno_nome": "LUAN COSTA SANTOS",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 20
         },
         {
             "chamada_id": 69856,
@@ -58344,6 +58512,20 @@
             "professor_id": 36
         },
         {
+            "chamada_id": 74527,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:58:05",
+            "aluno_id": 537,
+            "aluno_nome": "FRANCISCO VINÍCIUS DE OLIVEIRA VERÍSSIMO",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 1371,
             "data": "2026-04-06",
             "status": "falta",
@@ -64686,6 +64868,20 @@
             "professor_id": 36
         },
         {
+            "chamada_id": 74541,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:58:05",
+            "aluno_id": 241,
+            "aluno_nome": "JOSE ELYSON SOUZA DE OLIVEIRA",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 3100,
             "data": "2026-04-10",
             "status": "falta",
@@ -70580,6 +70776,20 @@
             "professor_id": 36
         },
         {
+            "chamada_id": 74555,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:58:05",
+            "aluno_id": 255,
+            "aluno_nome": "RAILSON MAIA CAVALCANTE",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 137,
             "data": "2026-02-19",
             "status": "falta",
@@ -71354,6 +71564,20 @@
             "data": "2026-11-26",
             "status": "falta",
             "created_at": "2026-11-26T08:00:30",
+            "aluno_id": 256,
+            "aluno_nome": "RAIMUNDO CAIO DA SILVA",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
+            "chamada_id": 74556,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:58:05",
             "aluno_id": 256,
             "aluno_nome": "RAIMUNDO CAIO DA SILVA",
             "turma_id": 6,
@@ -72496,6 +72720,20 @@
             "curso_id": 13,
             "curso_nome": "Desenvolvimento de Sistemas 2",
             "professor_id": 11
+        },
+        {
+            "chamada_id": 74560,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T07:58:05",
+            "aluno_id": 260,
+            "aluno_nome": "THAUANNY NICOLLY DA SILVA CRUZ",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
         },
         {
             "chamada_id": 5457,
@@ -130206,6 +130444,20 @@
             "professor_id": 11
         },
         {
+            "chamada_id": 74652,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T09:13:14",
+            "aluno_id": 439,
+            "aluno_nome": "Ana Evelyn da Silva",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 5765,
             "data": "2026-04-22",
             "status": "falta",
@@ -133818,6 +134070,20 @@
             "professor_id": 11
         },
         {
+            "chamada_id": 74664,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T09:13:14",
+            "aluno_id": 451,
+            "aluno_nome": "Gabriele Silva Braga",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 1110,
             "data": "2026-04-01",
             "status": "falta",
@@ -134796,6 +135062,20 @@
             "curso_id": 7,
             "curso_nome": "Informática 1",
             "professor_id": 11
+        },
+        {
+            "chamada_id": 74668,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T09:13:14",
+            "aluno_id": 457,
+            "aluno_nome": "Jefferson Oliveira Braga",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 36
         },
         {
             "chamada_id": 16424,
@@ -136062,6 +136342,20 @@
             "data": "2026-11-26",
             "status": "falta",
             "created_at": "2026-11-26T10:29:27",
+            "aluno_id": 460,
+            "aluno_nome": "Juliana Souza Lino",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 36
+        },
+        {
+            "chamada_id": 74672,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T09:13:14",
             "aluno_id": 460,
             "aluno_nome": "Juliana Souza Lino",
             "turma_id": 11,
@@ -137528,6 +137822,20 @@
             "professor_id": 11
         },
         {
+            "chamada_id": 74676,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T09:13:14",
+            "aluno_id": 464,
+            "aluno_nome": "Levi Nunes Freire Constâncio",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 171,
             "data": "2026-02-20",
             "status": "falta",
@@ -137834,6 +138142,20 @@
             "curso_id": 7,
             "curso_nome": "Informática 1",
             "professor_id": 11
+        },
+        {
+            "chamada_id": 74677,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T09:13:14",
+            "aluno_id": 465,
+            "aluno_nome": "Lucas Renan Rebouças da Silva",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 36
         },
         {
             "chamada_id": 740,
@@ -139478,6 +139800,20 @@
             "data": "2026-11-25",
             "status": "falta",
             "created_at": "2026-11-25T08:57:43",
+            "aluno_id": 470,
+            "aluno_nome": "Marlyson Ryan nascimento da Costa",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 36
+        },
+        {
+            "chamada_id": 74682,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T09:13:14",
             "aluno_id": 470,
             "aluno_nome": "Marlyson Ryan nascimento da Costa",
             "turma_id": 11,
@@ -141812,6 +142148,20 @@
             "professor_id": 11
         },
         {
+            "chamada_id": 74689,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T09:13:14",
+            "aluno_id": 477,
+            "aluno_nome": "Tarcio Roberto Cunha Júnior",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 184,
             "data": "2026-02-20",
             "status": "falta",
@@ -143070,6 +143420,20 @@
             "curso_id": 7,
             "curso_nome": "Informática 1",
             "professor_id": 33
+        },
+        {
+            "chamada_id": 74693,
+            "data": "2026-12-02",
+            "status": "falta",
+            "created_at": "2026-12-02T09:13:14",
+            "aluno_id": 481,
+            "aluno_nome": "Ytalo Levy da Silva",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 36
         },
         {
             "chamada_id": 15973,
