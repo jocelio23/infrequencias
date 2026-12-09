@@ -1,9 +1,9 @@
 {
     "sistema": "Escola",
     "tipo": "Infrequências",
-    "data_extracao": "2026-12-08",
-    "data_hora_extracao": "2026-12-08T14:30:09.311106",
-    "total_faltas": 11481,
+    "data_extracao": "2026-12-09",
+    "data_hora_extracao": "2026-12-09T14:30:09.479159",
+    "total_faltas": 11553,
     "infrequencias": [
         {
             "chamada_id": 494,
@@ -25360,6 +25360,20 @@
             "professor_id": 28
         },
         {
+            "chamada_id": 76272,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:40:04",
+            "aluno_id": 96,
+            "aluno_nome": "DÉBORA ÉMILLE SANTOS CUNHA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 414,
             "data": "2026-03-30",
             "status": "falta",
@@ -28048,6 +28062,20 @@
             "professor_id": 28
         },
         {
+            "chamada_id": 76280,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:40:04",
+            "aluno_id": 105,
+            "aluno_nome": "JOÃO LINKON SOUZA CARVALHO",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 423,
             "data": "2026-03-30",
             "status": "falta",
@@ -28662,6 +28690,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 28
+        },
+        {
+            "chamada_id": 76281,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:40:04",
+            "aluno_id": 106,
+            "aluno_nome": "JOÃO LUCAS BRAGA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
         },
         {
             "chamada_id": 1798,
@@ -29532,6 +29574,20 @@
             "professor_id": 28
         },
         {
+            "chamada_id": 76284,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:40:04",
+            "aluno_id": 108,
+            "aluno_nome": "JÚLIA HANNA SILVA REBOUÇAS",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 1206,
             "data": "2026-04-01",
             "status": "falta",
@@ -30202,6 +30258,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 28
+        },
+        {
+            "chamada_id": 76287,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:40:04",
+            "aluno_id": 111,
+            "aluno_nome": "LEVI DA SILVA PEREIRA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
         },
         {
             "chamada_id": 29110,
@@ -31630,6 +31700,20 @@
             "curso_id": 8,
             "curso_nome": "Agronegócio 1",
             "professor_id": 28
+        },
+        {
+            "chamada_id": 76290,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:40:04",
+            "aluno_id": 115,
+            "aluno_nome": "LUIZ VINICIUS MENDONÇA DE SOUSA",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
         },
         {
             "chamada_id": 24909,
@@ -35202,6 +35286,20 @@
             "professor_id": 28
         },
         {
+            "chamada_id": 76306,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:40:04",
+            "aluno_id": 131,
+            "aluno_nome": "VIVIANE MAIA PORTO",
+            "turma_id": 3,
+            "turma_nome": "Agronegócio 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 8,
+            "curso_nome": "Agronegócio 1",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 5636,
             "data": "2026-04-21",
             "status": "falta",
@@ -36616,6 +36714,20 @@
             "professor_id": 32
         },
         {
+            "chamada_id": 76531,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T09:23:58",
+            "aluno_id": 132,
+            "aluno_nome": "Ana Stefani Do Nascimento Oliveira",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 2231,
             "data": "2026-04-09",
             "status": "falta",
@@ -37930,6 +38042,20 @@
             "curso_id": 12,
             "curso_nome": "Agronegócio 2",
             "professor_id": 30
+        },
+        {
+            "chamada_id": 76537,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T09:23:58",
+            "aluno_id": 138,
+            "aluno_nome": "Dhavila Diogo Reboucas",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 19
         },
         {
             "chamada_id": 1959,
@@ -40046,6 +40172,20 @@
             "professor_id": 32
         },
         {
+            "chamada_id": 76542,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T09:23:58",
+            "aluno_id": 143,
+            "aluno_nome": "Francisco Reinaldo Da Silva Neto",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 2242,
             "data": "2026-04-09",
             "status": "falta",
@@ -40856,6 +40996,20 @@
             "curso_id": 12,
             "curso_nome": "Agronegócio 2",
             "professor_id": 30
+        },
+        {
+            "chamada_id": 76545,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T09:23:58",
+            "aluno_id": 146,
+            "aluno_nome": "Icaro Iury Silva",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 19
         },
         {
             "chamada_id": 1333,
@@ -42328,6 +42482,20 @@
             "professor_id": 30
         },
         {
+            "chamada_id": 76553,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T09:23:58",
+            "aluno_id": 154,
+            "aluno_nome": "Leticia Gabrielly Moura Braga",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 648,
             "data": "2026-03-30",
             "status": "falta",
@@ -42732,6 +42900,20 @@
             "curso_id": 12,
             "curso_nome": "Agronegócio 2",
             "professor_id": 21
+        },
+        {
+            "chamada_id": 76554,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T09:23:58",
+            "aluno_id": 155,
+            "aluno_nome": "Lorrana Batista Almeida",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 19
         },
         {
             "chamada_id": 1342,
@@ -44344,6 +44526,20 @@
             "professor_id": 32
         },
         {
+            "chamada_id": 76562,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T09:23:58",
+            "aluno_id": 163,
+            "aluno_nome": "Mislayne Gabriely Rodrigues Da Silva",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 1350,
             "data": "2026-04-01",
             "status": "falta",
@@ -44706,6 +44902,20 @@
             "curso_id": 12,
             "curso_nome": "Agronegócio 2",
             "professor_id": 21
+        },
+        {
+            "chamada_id": 76563,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T09:23:58",
+            "aluno_id": 164,
+            "aluno_nome": "Nayara Da Silva Ferreira",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 19
         },
         {
             "chamada_id": 1985,
@@ -45114,6 +45324,20 @@
             "professor_id": 30
         },
         {
+            "chamada_id": 76564,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T09:23:58",
+            "aluno_id": 165,
+            "aluno_nome": "Oscaleane Pereira Da Costa",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 19
+        },
+        {
             "chamada_id": 659,
             "data": "2026-03-30",
             "status": "falta",
@@ -45350,6 +45574,20 @@
             "curso_id": 12,
             "curso_nome": "Agronegócio 2",
             "professor_id": 30
+        },
+        {
+            "chamada_id": 76565,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T09:23:58",
+            "aluno_id": 166,
+            "aluno_nome": "Paloma Reboucas Bezerra",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 19
         },
         {
             "chamada_id": 16791,
@@ -46224,6 +46462,20 @@
             "data": "2026-12-08",
             "status": "falta",
             "created_at": "2026-12-08T13:52:49",
+            "aluno_id": 171,
+            "aluno_nome": "Sophia Mary Silva De Oliveira",
+            "turma_id": 4,
+            "turma_nome": "Agronegócio 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 12,
+            "curso_nome": "Agronegócio 2",
+            "professor_id": 19
+        },
+        {
+            "chamada_id": 76570,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T09:23:58",
             "aluno_id": 171,
             "aluno_nome": "Sophia Mary Silva De Oliveira",
             "turma_id": 4,
@@ -57196,6 +57448,20 @@
             "professor_id": 36
         },
         {
+            "chamada_id": 76356,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
+            "aluno_id": 221,
+            "aluno_nome": "ANA LARA LOPES FELIX",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 865,
             "data": "2026-03-31",
             "status": "falta",
@@ -57970,6 +58236,20 @@
             "data": "2026-11-26",
             "status": "falta",
             "created_at": "2026-11-26T08:00:30",
+            "aluno_id": 224,
+            "aluno_nome": "ENTONY CAMPOS DO NASCIMENTO",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
+            "chamada_id": 76359,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
             "aluno_id": 224,
             "aluno_nome": "ENTONY CAMPOS DO NASCIMENTO",
             "turma_id": 6,
@@ -60206,6 +60486,20 @@
             "professor_id": 29
         },
         {
+            "chamada_id": 76362,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
+            "aluno_id": 537,
+            "aluno_nome": "FRANCISCO VINÍCIUS DE OLIVEIRA VERÍSSIMO",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 1371,
             "data": "2026-04-06",
             "status": "falta",
@@ -62236,6 +62530,20 @@
             "professor_id": 36
         },
         {
+            "chamada_id": 76365,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
+            "aluno_id": 229,
+            "aluno_nome": "GABRIEL RAMOS DE SOUZA OLIVEIRA",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 1374,
             "data": "2026-04-06",
             "status": "falta",
@@ -62534,6 +62842,20 @@
             "data": "2026-12-01",
             "status": "falta",
             "created_at": "2026-12-01T11:24:58",
+            "aluno_id": 230,
+            "aluno_nome": "GABRIEL REBOUCAS PIMENTEL",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
+            "chamada_id": 76366,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
             "aluno_id": 230,
             "aluno_nome": "GABRIEL REBOUCAS PIMENTEL",
             "turma_id": 6,
@@ -63248,6 +63570,20 @@
             "data": "2026-12-03",
             "status": "falta",
             "created_at": "2026-12-03T11:42:53",
+            "aluno_id": 231,
+            "aluno_nome": "GAEL DI ANKA SOUZA SILVA",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
+            "chamada_id": 76367,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
             "aluno_id": 231,
             "aluno_nome": "GAEL DI ANKA SOUZA SILVA",
             "turma_id": 6,
@@ -64686,6 +65022,20 @@
             "professor_id": 36
         },
         {
+            "chamada_id": 76371,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
+            "aluno_id": 236,
+            "aluno_nome": "IAN MAIA TAHIM",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 378,
             "data": "2026-03-30",
             "status": "falta",
@@ -65334,6 +65684,20 @@
             "data": "2026-12-03",
             "status": "falta",
             "created_at": "2026-12-03T11:42:53",
+            "aluno_id": 237,
+            "aluno_nome": "ISABELLY GUIMARAES REBOUCAS",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
+            "chamada_id": 76372,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
             "aluno_id": 237,
             "aluno_nome": "ISABELLY GUIMARAES REBOUCAS",
             "turma_id": 6,
@@ -66742,6 +67106,20 @@
             "curso_id": 13,
             "curso_nome": "Desenvolvimento de Sistemas 2",
             "professor_id": 29
+        },
+        {
+            "chamada_id": 76376,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
+            "aluno_id": 241,
+            "aluno_nome": "JOSE ELYSON SOUZA DE OLIVEIRA",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
         },
         {
             "chamada_id": 3100,
@@ -69226,6 +69604,20 @@
             "data": "2026-12-01",
             "status": "falta",
             "created_at": "2026-12-01T11:24:58",
+            "aluno_id": 248,
+            "aluno_nome": "MARIA NATHALIA ROCHA RODRIGUES",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
+            "chamada_id": 76383,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
             "aluno_id": 248,
             "aluno_nome": "MARIA NATHALIA ROCHA RODRIGUES",
             "turma_id": 6,
@@ -72680,6 +73072,20 @@
             "professor_id": 29
         },
         {
+            "chamada_id": 76390,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
+            "aluno_id": 255,
+            "aluno_nome": "RAILSON MAIA CAVALCANTE",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 137,
             "data": "2026-02-19",
             "status": "falta",
@@ -73468,6 +73874,20 @@
             "data": "2026-12-02",
             "status": "falta",
             "created_at": "2026-12-02T07:58:05",
+            "aluno_id": 256,
+            "aluno_nome": "RAIMUNDO CAIO DA SILVA",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
+            "chamada_id": 76391,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
             "aluno_id": 256,
             "aluno_nome": "RAIMUNDO CAIO DA SILVA",
             "turma_id": 6,
@@ -74616,6 +75036,20 @@
             "data": "2026-12-02",
             "status": "falta",
             "created_at": "2026-12-02T07:58:05",
+            "aluno_id": 260,
+            "aluno_nome": "THAUANNY NICOLLY DA SILVA CRUZ",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
+            "chamada_id": 76395,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T07:55:55",
             "aluno_id": 260,
             "aluno_nome": "THAUANNY NICOLLY DA SILVA CRUZ",
             "turma_id": 6,
@@ -85210,6 +85644,20 @@
             "professor_id": 29
         },
         {
+            "chamada_id": 76578,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 310,
+            "aluno_nome": "ARIANE BRAGA DE FARIAS",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
+        },
+        {
             "chamada_id": 2324,
             "data": "2026-04-09",
             "status": "falta",
@@ -86680,6 +87128,20 @@
             "professor_id": 32
         },
         {
+            "chamada_id": 76579,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 311,
+            "aluno_nome": "ARTHUR FELIX TEIXEIRA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
+        },
+        {
             "chamada_id": 3127,
             "data": "2026-04-10",
             "status": "falta",
@@ -86874,6 +87336,20 @@
             "curso_id": 14,
             "curso_nome": "Guia de Turismo 2",
             "professor_id": 29
+        },
+        {
+            "chamada_id": 76580,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 312,
+            "aluno_nome": "CAMILLY VITORIA DE OLIVEIRA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
         },
         {
             "chamada_id": 5510,
@@ -87392,6 +87868,20 @@
             "curso_id": 14,
             "curso_nome": "Guia de Turismo 2",
             "professor_id": 29
+        },
+        {
+            "chamada_id": 76581,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 313,
+            "aluno_nome": "Carlos Antônio de Sousa Araújo",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
         },
         {
             "chamada_id": 2327,
@@ -89912,6 +90402,20 @@
             "curso_id": 14,
             "curso_nome": "Guia de Turismo 2",
             "professor_id": 32
+        },
+        {
+            "chamada_id": 76587,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 319,
+            "aluno_nome": "FRANCISCO VICTOR REBOUCAS ALVES",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
         },
         {
             "chamada_id": 463,
@@ -92504,6 +93008,20 @@
             "professor_id": 29
         },
         {
+            "chamada_id": 76595,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 327,
+            "aluno_nome": "LANA RAQUEL COSTA LIMA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
+        },
+        {
             "chamada_id": 6388,
             "data": "2026-03-26",
             "status": "falta",
@@ -93582,6 +94100,20 @@
             "professor_id": 32
         },
         {
+            "chamada_id": 76596,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 328,
+            "aluno_nome": "LUCAS TARCILLY SILVA BRAGA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
+        },
+        {
             "chamada_id": 6166,
             "data": "2026-04-22",
             "status": "falta",
@@ -93922,6 +94454,20 @@
             "data": "2026-11-25",
             "status": "falta",
             "created_at": "2026-11-25T08:10:15",
+            "aluno_id": 329,
+            "aluno_nome": "LUIS FABIANO DE OLIVEIRA FERNANDES SILVA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
+        },
+        {
+            "chamada_id": 76597,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
             "aluno_id": 329,
             "aluno_nome": "LUIS FABIANO DE OLIVEIRA FERNANDES SILVA",
             "turma_id": 8,
@@ -96032,6 +96578,20 @@
             "professor_id": 32
         },
         {
+            "chamada_id": 76601,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 334,
+            "aluno_nome": "MARESSA DA SILVA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
+        },
+        {
             "chamada_id": 6395,
             "data": "2026-03-26",
             "status": "falta",
@@ -96716,6 +97276,20 @@
             "curso_id": 14,
             "curso_nome": "Guia de Turismo 2",
             "professor_id": 32
+        },
+        {
+            "chamada_id": 76603,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 336,
+            "aluno_nome": "MARIA STHEFANY DE OLIVEIRA MAIA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
         },
         {
             "chamada_id": 480,
@@ -98118,6 +98692,20 @@
             "professor_id": 32
         },
         {
+            "chamada_id": 76605,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 338,
+            "aluno_nome": "MAYRA CIBELE SANTOS BRAGA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
+        },
+        {
             "chamada_id": 13562,
             "data": "2026-05-08",
             "status": "falta",
@@ -98846,6 +99434,20 @@
             "professor_id": 32
         },
         {
+            "chamada_id": 76607,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 340,
+            "aluno_nome": "NAUHANA DA SILVA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
+        },
+        {
             "chamada_id": 8604,
             "data": "2026-04-28",
             "status": "falta",
@@ -99138,6 +99740,20 @@
             "curso_id": 14,
             "curso_nome": "Guia de Turismo 2",
             "professor_id": 29
+        },
+        {
+            "chamada_id": 76608,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 341,
+            "aluno_nome": "PAULO KAUAN SILVEIRA DA SILVA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
         },
         {
             "chamada_id": 6402,
@@ -100190,6 +100806,20 @@
             "professor_id": 32
         },
         {
+            "chamada_id": 76610,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 343,
+            "aluno_nome": "RAYRA HELLEN FELIX DA SILVA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
+        },
+        {
             "chamada_id": 487,
             "data": "2026-03-30",
             "status": "falta",
@@ -101030,6 +101660,20 @@
             "professor_id": 29
         },
         {
+            "chamada_id": 76611,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 344,
+            "aluno_nome": "REBECA LAYANNE FREIRE COSTA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
+        },
+        {
             "chamada_id": 6405,
             "data": "2026-03-26",
             "status": "falta",
@@ -101588,6 +102232,20 @@
             "curso_id": 14,
             "curso_nome": "Guia de Turismo 2",
             "professor_id": 32
+        },
+        {
+            "chamada_id": 76612,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T10:59:15",
+            "aluno_id": 345,
+            "aluno_nome": "RHANA APARECIDA SILVA DE PAIVA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 35
         },
         {
             "chamada_id": 2359,
@@ -133818,6 +134476,20 @@
             "professor_id": 11
         },
         {
+            "chamada_id": 76445,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 440,
+            "aluno_nome": "Arthur Rebouças Farias",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
+        },
+        {
             "chamada_id": 7748,
             "data": "2026-04-27",
             "status": "falta",
@@ -134502,6 +135174,20 @@
             "curso_id": 7,
             "curso_nome": "Informática 1",
             "professor_id": 31
+        },
+        {
+            "chamada_id": 76449,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 443,
+            "aluno_nome": "Davi Costa da Silva",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
         },
         {
             "chamada_id": 16412,
@@ -137486,6 +138172,20 @@
             "professor_id": 31
         },
         {
+            "chamada_id": 76456,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 451,
+            "aluno_nome": "Gabriele Silva Braga",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
+        },
+        {
             "chamada_id": 1110,
             "data": "2026-04-01",
             "status": "falta",
@@ -138956,6 +139656,20 @@
             "professor_id": 36
         },
         {
+            "chamada_id": 76462,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 459,
+            "aluno_nome": "João Eduardo da Silva Damasceno",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
+        },
+        {
             "chamada_id": 53836,
             "data": "2026-09-21",
             "status": "falta",
@@ -139880,6 +140594,20 @@
             "professor_id": 36
         },
         {
+            "chamada_id": 76464,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 460,
+            "aluno_nome": "Juliana Souza Lino",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
+        },
+        {
             "chamada_id": 735,
             "data": "2026-03-30",
             "status": "falta",
@@ -140678,6 +141406,20 @@
             "professor_id": 31
         },
         {
+            "chamada_id": 76467,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 463,
+            "aluno_nome": "Kevin Costa da Silva",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
+        },
+        {
             "chamada_id": 170,
             "data": "2026-02-20",
             "status": "falta",
@@ -141420,6 +142162,20 @@
             "professor_id": 31
         },
         {
+            "chamada_id": 76468,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 464,
+            "aluno_nome": "Levi Nunes Freire Constâncio",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
+        },
+        {
             "chamada_id": 171,
             "data": "2026-02-20",
             "status": "falta",
@@ -141740,6 +142496,20 @@
             "curso_id": 7,
             "curso_nome": "Informática 1",
             "professor_id": 36
+        },
+        {
+            "chamada_id": 76469,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 465,
+            "aluno_nome": "Lucas Renan Rebouças da Silva",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
         },
         {
             "chamada_id": 740,
@@ -142580,6 +143350,20 @@
             "curso_id": 7,
             "curso_nome": "Informática 1",
             "professor_id": 31
+        },
+        {
+            "chamada_id": 76473,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 469,
+            "aluno_nome": "Mariany Torquato Barreto",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
         },
         {
             "chamada_id": 176,
@@ -143476,6 +144260,20 @@
             "curso_id": 7,
             "curso_nome": "Informática 1",
             "professor_id": 31
+        },
+        {
+            "chamada_id": 76474,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 470,
+            "aluno_nome": "Marlyson Ryan nascimento da Costa",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
         },
         {
             "chamada_id": 1128,
@@ -146712,6 +147510,20 @@
             "professor_id": 31
         },
         {
+            "chamada_id": 76482,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 478,
+            "aluno_nome": "Vinicius da Silva Pereira",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
+        },
+        {
             "chamada_id": 16530,
             "data": "2026-05-15",
             "status": "falta",
@@ -146850,6 +147662,20 @@
             "curso_id": 7,
             "curso_nome": "Informática 1",
             "professor_id": 31
+        },
+        {
+            "chamada_id": 76483,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T08:11:28",
+            "aluno_id": 479,
+            "aluno_nome": "Vitória Emanuelly Cabral Rodrigues",
+            "turma_id": 11,
+            "turma_nome": "Informática 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 7,
+            "curso_nome": "Informática 1",
+            "professor_id": 29
         },
         {
             "chamada_id": 12919,
@@ -147570,6 +148396,20 @@
             "data": "2026-12-01",
             "status": "falta",
             "created_at": "2026-12-01T08:15:44",
+            "aluno_id": 484,
+            "aluno_nome": "Alexandre da Silva Farias",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
+        },
+        {
+            "chamada_id": 76665,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
             "aluno_id": 484,
             "aluno_nome": "Alexandre da Silva Farias",
             "turma_id": 12,
@@ -149512,6 +150352,20 @@
             "professor_id": 44
         },
         {
+            "chamada_id": 76673,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
+            "aluno_id": 492,
+            "aluno_nome": "Carlos Maciel da Silva Costa",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
+        },
+        {
             "chamada_id": 933,
             "data": "2026-03-31",
             "status": "falta",
@@ -150056,6 +150910,20 @@
             "curso_id": 9,
             "curso_nome": "Sistemas de Energia 1",
             "professor_id": 30
+        },
+        {
+            "chamada_id": 76675,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
+            "aluno_id": 494,
+            "aluno_nome": "Francielly Félix Rodrigues",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
         },
         {
             "chamada_id": 552,
@@ -151036,6 +151904,20 @@
             "curso_id": 9,
             "curso_nome": "Sistemas de Energia 1",
             "professor_id": 30
+        },
+        {
+            "chamada_id": 76676,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
+            "aluno_id": 495,
+            "aluno_nome": "Francisco Denilson Rebouças da Silva",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
         },
         {
             "chamada_id": 22487,
@@ -152074,6 +152956,20 @@
             "professor_id": 30
         },
         {
+            "chamada_id": 76681,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
+            "aluno_id": 500,
+            "aluno_nome": "Icaro da Silva Cruz",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
+        },
+        {
             "chamada_id": 1510,
             "data": "2026-04-07",
             "status": "falta",
@@ -152564,6 +153460,20 @@
             "professor_id": 44
         },
         {
+            "chamada_id": 76682,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
+            "aluno_id": 501,
+            "aluno_nome": "Israel de Oliveira Alves Filho",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
+        },
+        {
             "chamada_id": 5737,
             "data": "2026-04-22",
             "status": "falta",
@@ -152898,6 +153808,20 @@
             "curso_id": 9,
             "curso_nome": "Sistemas de Energia 1",
             "professor_id": 30
+        },
+        {
+            "chamada_id": 76683,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
+            "aluno_id": 533,
+            "aluno_nome": "João Pedro Felix Oliveira Alves",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
         },
         {
             "chamada_id": 6860,
@@ -155210,6 +156134,20 @@
             "professor_id": 21
         },
         {
+            "chamada_id": 76691,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
+            "aluno_id": 509,
+            "aluno_nome": "Maria Clara Gomes Beserra",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
+        },
+        {
             "chamada_id": 567,
             "data": "2026-03-30",
             "status": "falta",
@@ -156286,6 +157224,20 @@
             "curso_id": 9,
             "curso_nome": "Sistemas de Energia 1",
             "professor_id": 21
+        },
+        {
+            "chamada_id": 76694,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
+            "aluno_id": 540,
+            "aluno_nome": "Maria Eduarda Oliveira da Costa",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
         },
         {
             "chamada_id": 24958,
@@ -158892,6 +159844,20 @@
             "professor_id": 21
         },
         {
+            "chamada_id": 76704,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
+            "aluno_id": 522,
+            "aluno_nome": "Ruan Pablo Guimarães Rebouças",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
+        },
+        {
             "chamada_id": 580,
             "data": "2026-03-30",
             "status": "falta",
@@ -159352,6 +160318,20 @@
             "curso_id": 9,
             "curso_nome": "Sistemas de Energia 1",
             "professor_id": 30
+        },
+        {
+            "chamada_id": 76705,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
+            "aluno_id": 523,
+            "aluno_nome": "Rutyellen Soares da Cruz Rebouças",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
         },
         {
             "chamada_id": 581,
@@ -159918,6 +160898,20 @@
             "data": "2026-12-08",
             "status": "falta",
             "created_at": "2026-12-08T10:18:59",
+            "aluno_id": 524,
+            "aluno_nome": "Shirleiy Henrique Martins",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
+        },
+        {
+            "chamada_id": 76706,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
             "aluno_id": 524,
             "aluno_nome": "Shirleiy Henrique Martins",
             "turma_id": 12,
@@ -160730,6 +161724,20 @@
             "data": "2026-12-08",
             "status": "falta",
             "created_at": "2026-12-08T10:18:59",
+            "aluno_id": 525,
+            "aluno_nome": "Tailane Batista Amancio",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
+        },
+        {
+            "chamada_id": 76707,
+            "data": "2026-12-09",
+            "status": "falta",
+            "created_at": "2026-12-09T12:28:19",
             "aluno_id": 525,
             "aluno_nome": "Tailane Batista Amancio",
             "turma_id": 12,
