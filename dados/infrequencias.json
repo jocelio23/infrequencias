@@ -1,9 +1,9 @@
 {
     "sistema": "Escola",
     "tipo": "Infrequências",
-    "data_extracao": "2026-12-16",
-    "data_hora_extracao": "2026-12-16T14:30:09.168105",
-    "total_faltas": 11842,
+    "data_extracao": "2026-12-17",
+    "data_hora_extracao": "2026-12-17T14:30:08.935004",
+    "total_faltas": 11849,
     "infrequencias": [
         {
             "chamada_id": 494,
@@ -752,6 +752,20 @@
             "data": "2026-12-14",
             "status": "falta",
             "created_at": "2026-12-14T10:40:05",
+            "aluno_id": 1,
+            "aluno_nome": "ALICE JORDANA DA PAZ SANTOS",
+            "turma_id": 1,
+            "turma_nome": "Administração 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 11,
+            "curso_nome": "Administração 2",
+            "professor_id": 30
+        },
+        {
+            "chamada_id": 78663,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T12:43:20",
             "aluno_id": 1,
             "aluno_nome": "ALICE JORDANA DA PAZ SANTOS",
             "turma_id": 1,
@@ -2446,6 +2460,20 @@
             "data": "2026-12-14",
             "status": "falta",
             "created_at": "2026-12-14T10:40:05",
+            "aluno_id": 6,
+            "aluno_nome": "CARLOS MATHEUS SILVA DA COSTA",
+            "turma_id": 1,
+            "turma_nome": "Administração 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 11,
+            "curso_nome": "Administração 2",
+            "professor_id": 30
+        },
+        {
+            "chamada_id": 78668,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T12:43:20",
             "aluno_id": 6,
             "aluno_nome": "CARLOS MATHEUS SILVA DA COSTA",
             "turma_id": 1,
@@ -14718,6 +14746,20 @@
             "curso_id": 11,
             "curso_nome": "Administração 2",
             "professor_id": 32
+        },
+        {
+            "chamada_id": 78703,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T12:43:20",
+            "aluno_id": 42,
+            "aluno_nome": "SÁVILA MARQUES DE SOUSA",
+            "turma_id": 1,
+            "turma_nome": "Administração 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 11,
+            "curso_nome": "Administração 2",
+            "professor_id": 30
         },
         {
             "chamada_id": 8833,
@@ -62236,6 +62278,20 @@
             "professor_id": 29
         },
         {
+            "chamada_id": 78627,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T07:45:35",
+            "aluno_id": 537,
+            "aluno_nome": "FRANCISCO VINÍCIUS DE OLIVEIRA VERÍSSIMO",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
+        },
+        {
             "chamada_id": 1371,
             "data": "2026-04-06",
             "status": "falta",
@@ -64362,6 +64418,20 @@
             "curso_id": 13,
             "curso_nome": "Desenvolvimento de Sistemas 2",
             "professor_id": 29
+        },
+        {
+            "chamada_id": 78630,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T07:45:35",
+            "aluno_id": 229,
+            "aluno_nome": "GABRIEL RAMOS DE SOUZA OLIVEIRA",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
         },
         {
             "chamada_id": 1374,
@@ -69108,6 +69178,20 @@
             "curso_id": 13,
             "curso_nome": "Desenvolvimento de Sistemas 2",
             "professor_id": 29
+        },
+        {
+            "chamada_id": 78641,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T07:45:35",
+            "aluno_id": 241,
+            "aluno_nome": "JOSE ELYSON SOUZA DE OLIVEIRA",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
         },
         {
             "chamada_id": 3100,
@@ -75212,6 +75296,20 @@
             "curso_id": 13,
             "curso_nome": "Desenvolvimento de Sistemas 2",
             "professor_id": 29
+        },
+        {
+            "chamada_id": 78655,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T07:45:35",
+            "aluno_id": 255,
+            "aluno_nome": "RAILSON MAIA CAVALCANTE",
+            "turma_id": 6,
+            "turma_nome": "Desenvolvimento de Sistemas 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 13,
+            "curso_nome": "Desenvolvimento de Sistemas 2",
+            "professor_id": 36
         },
         {
             "chamada_id": 137,
