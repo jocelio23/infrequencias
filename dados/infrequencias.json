@@ -1,9 +1,9 @@
 {
     "sistema": "Escola",
     "tipo": "Infrequências",
-    "data_extracao": "2026-12-17",
-    "data_hora_extracao": "2026-12-17T14:30:08.935004",
-    "total_faltas": 11849,
+    "data_extracao": "2026-12-21",
+    "data_hora_extracao": "2026-12-21T14:30:10.160138",
+    "total_faltas": 11865,
     "infrequencias": [
         {
             "chamada_id": 494,
@@ -774,6 +774,20 @@
             "curso_id": 11,
             "curso_nome": "Administração 2",
             "professor_id": 30
+        },
+        {
+            "chamada_id": 78796,
+            "data": "2026-12-21",
+            "status": "falta",
+            "created_at": "2026-12-21T13:01:15",
+            "aluno_id": 1,
+            "aluno_nome": "ALICE JORDANA DA PAZ SANTOS",
+            "turma_id": 1,
+            "turma_nome": "Administração 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 11,
+            "curso_nome": "Administração 2",
+            "professor_id": 22
         },
         {
             "chamada_id": 7058,
@@ -6416,6 +6430,20 @@
             "curso_id": 11,
             "curso_nome": "Administração 2",
             "professor_id": 32
+        },
+        {
+            "chamada_id": 78811,
+            "data": "2026-12-21",
+            "status": "falta",
+            "created_at": "2026-12-21T13:01:15",
+            "aluno_id": 16,
+            "aluno_nome": "GABRIEL RAVI DA SILVA",
+            "turma_id": 1,
+            "turma_nome": "Administração 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 11,
+            "curso_nome": "Administração 2",
+            "professor_id": 22
         },
         {
             "chamada_id": 510,
@@ -89536,6 +89564,20 @@
             "professor_id": 39
         },
         {
+            "chamada_id": 78757,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:39:20",
+            "aluno_id": 311,
+            "aluno_nome": "ARTHUR FELIX TEIXEIRA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 39
+        },
+        {
             "chamada_id": 3127,
             "data": "2026-04-10",
             "status": "falta",
@@ -92858,6 +92900,20 @@
             "data": "2026-12-15",
             "status": "falta",
             "created_at": "2026-12-15T08:44:18",
+            "aluno_id": 319,
+            "aluno_nome": "FRANCISCO VICTOR REBOUCAS ALVES",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 39
+        },
+        {
+            "chamada_id": 78765,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:39:20",
             "aluno_id": 319,
             "aluno_nome": "FRANCISCO VICTOR REBOUCAS ALVES",
             "turma_id": 8,
@@ -96582,6 +96638,20 @@
             "data": "2026-12-15",
             "status": "falta",
             "created_at": "2026-12-15T08:44:18",
+            "aluno_id": 328,
+            "aluno_nome": "LUCAS TARCILLY SILVA BRAGA",
+            "turma_id": 8,
+            "turma_nome": "Guia de Turismo 2 - 2º Ano",
+            "ano": "2º Ano",
+            "curso_id": 14,
+            "curso_nome": "Guia de Turismo 2",
+            "professor_id": 39
+        },
+        {
+            "chamada_id": 78774,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:39:20",
             "aluno_id": 328,
             "aluno_nome": "LUCAS TARCILLY SILVA BRAGA",
             "turma_id": 8,
@@ -119300,6 +119370,20 @@
             "professor_id": 39
         },
         {
+            "chamada_id": 78710,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:10:36",
+            "aluno_id": 398,
+            "aluno_nome": "ANA VITÓRIA DA SILVA",
+            "turma_id": 10,
+            "turma_nome": "Hospedagem 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 10,
+            "curso_nome": "Hospedagem 1",
+            "professor_id": 39
+        },
+        {
             "chamada_id": 278,
             "data": "2026-03-30",
             "status": "falta",
@@ -120228,6 +120312,20 @@
             "data": "2026-12-15",
             "status": "falta",
             "created_at": "2026-12-15T08:33:45",
+            "aluno_id": 399,
+            "aluno_nome": "ANTONIA INGRID DA SILVA BEZERRA",
+            "turma_id": 10,
+            "turma_nome": "Hospedagem 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 10,
+            "curso_nome": "Hospedagem 1",
+            "professor_id": 39
+        },
+        {
+            "chamada_id": 78711,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:10:36",
             "aluno_id": 399,
             "aluno_nome": "ANTONIA INGRID DA SILVA BEZERRA",
             "turma_id": 10,
@@ -122002,6 +122100,20 @@
             "professor_id": 39
         },
         {
+            "chamada_id": 78714,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:10:36",
+            "aluno_id": 402,
+            "aluno_nome": "BRITES MARIA SOUSA DA SILVA",
+            "turma_id": 10,
+            "turma_nome": "Hospedagem 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 10,
+            "curso_nome": "Hospedagem 1",
+            "professor_id": 39
+        },
+        {
             "chamada_id": 282,
             "data": "2026-03-30",
             "status": "falta",
@@ -123654,6 +123766,20 @@
             "professor_id": 39
         },
         {
+            "chamada_id": 78717,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:10:36",
+            "aluno_id": 405,
+            "aluno_nome": "FRANCISCA GLORIA REBOUÇAS ALVES",
+            "turma_id": 10,
+            "turma_nome": "Hospedagem 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 10,
+            "curso_nome": "Hospedagem 1",
+            "professor_id": 39
+        },
+        {
             "chamada_id": 5026,
             "data": "2026-04-17",
             "status": "falta",
@@ -124830,6 +124956,20 @@
             "professor_id": 22
         },
         {
+            "chamada_id": 78721,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:10:36",
+            "aluno_id": 534,
+            "aluno_nome": "ISABELY DA SILVA BIZERRA",
+            "turma_id": 10,
+            "turma_nome": "Hospedagem 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 10,
+            "curso_nome": "Hospedagem 1",
+            "professor_id": 39
+        },
+        {
             "chamada_id": 6767,
             "data": "2026-04-23",
             "status": "falta",
@@ -125772,6 +125912,20 @@
             "data": "2026-12-15",
             "status": "falta",
             "created_at": "2026-12-15T08:33:45",
+            "aluno_id": 411,
+            "aluno_nome": "JOÃO PEDRO NASCIMENTO VIANA",
+            "turma_id": 10,
+            "turma_nome": "Hospedagem 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 10,
+            "curso_nome": "Hospedagem 1",
+            "professor_id": 39
+        },
+        {
+            "chamada_id": 78723,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:10:36",
             "aluno_id": 411,
             "aluno_nome": "JOÃO PEDRO NASCIMENTO VIANA",
             "turma_id": 10,
@@ -130766,6 +130920,20 @@
             "professor_id": 39
         },
         {
+            "chamada_id": 78737,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:10:36",
+            "aluno_id": 424,
+            "aluno_nome": "RAY KAUAN COSTA LACERDA",
+            "turma_id": 10,
+            "turma_nome": "Hospedagem 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 10,
+            "curso_nome": "Hospedagem 1",
+            "professor_id": 39
+        },
+        {
             "chamada_id": 7133,
             "data": "2026-04-24",
             "status": "falta",
@@ -133174,6 +133342,20 @@
             "professor_id": 22
         },
         {
+            "chamada_id": 78744,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:10:36",
+            "aluno_id": 431,
+            "aluno_nome": "SORAYA KETHELLEN CARNEIRO DA SILVA",
+            "turma_id": 10,
+            "turma_nome": "Hospedagem 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 10,
+            "curso_nome": "Hospedagem 1",
+            "professor_id": 39
+        },
+        {
             "chamada_id": 5586,
             "data": "2026-04-21",
             "status": "falta",
@@ -134782,6 +134964,20 @@
             "curso_id": 10,
             "curso_nome": "Hospedagem 1",
             "professor_id": 22
+        },
+        {
+            "chamada_id": 78748,
+            "data": "2026-12-17",
+            "status": "falta",
+            "created_at": "2026-12-17T15:10:36",
+            "aluno_id": 434,
+            "aluno_nome": "VICENTE MARQUES SILVA COSTA",
+            "turma_id": 10,
+            "turma_nome": "Hospedagem 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 10,
+            "curso_nome": "Hospedagem 1",
+            "professor_id": 39
         },
         {
             "chamada_id": 5057,
@@ -153348,6 +153544,20 @@
             "professor_id": 44
         },
         {
+            "chamada_id": 78848,
+            "data": "2026-12-21",
+            "status": "falta",
+            "created_at": "2026-12-21T13:01:53",
+            "aluno_id": 490,
+            "aluno_nome": "Antony Victor Viana Barros",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
+        },
+        {
             "chamada_id": 1500,
             "data": "2026-04-07",
             "status": "falta",
@@ -155712,6 +155922,20 @@
             "curso_id": 9,
             "curso_nome": "Sistemas de Energia 1",
             "professor_id": 21
+        },
+        {
+            "chamada_id": 78853,
+            "data": "2026-12-21",
+            "status": "falta",
+            "created_at": "2026-12-21T13:01:53",
+            "aluno_id": 495,
+            "aluno_nome": "Francisco Denilson Rebouças da Silva",
+            "turma_id": 12,
+            "turma_nome": "Sistemas de Energia 1 - 1º Ano",
+            "ano": "1º Ano",
+            "curso_id": 9,
+            "curso_nome": "Sistemas de Energia 1",
+            "professor_id": 44
         },
         {
             "chamada_id": 22487,
